@@ -2,15 +2,17 @@
 
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 [![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/X3070968507/makefun-lock-character-0843b/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard)
-[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/X3070968507/makefun-lock-character-0843b/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 
-One reusable AI video formula for a short animated story that keeps the same character recognizable across scenes, shots, expressions and poses, with a constant voice: a never-rewritten Character Bible and identity anchors, a shot prompt template, continuity controls (seed, reference images, LoRA/adapter, wardrobe/props/background, transitions), sound design (voice profile, dialogue timing, lip-sync, ambience/music/SFX), QC (upscale, interpolation, artifact/flicker checks, export), and a troubleshooting checklist — compressed into a single dense structured formula.
+Bounty: https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976
+
+A reusable recipe for a short animated story that keeps one original character recognizable in every scene, shot, expression and pose, with a single steady voice and a clean finish. It packs a frozen character Bible with verbatim identity anchors, a fill-in shot template with a negative prompt, continuity locks (seed, reference image, LoRA/adapter, palette, props, backgrounds, last-frame transitions), sound defaults (saved voice profile, dialogue timing, phoneme lip-sync, ambience, music and SFX levels), a QC/export pass (deflicker, interpolation, upscale, colour-match), and a short repair list into one dense formula another creator can run end to end.
 
 ## Entry
 
-> LOCK FORMULA — 1) Character Bible (never rewrite): reference sheet (front/side/back, neutral+6 expressions, 3 poses, palette) + identity anchors verbatim every prompt: [name, age, face/eyes/nose, hair, signature outfit+colors, proportions, mark]. 2) Shot: '[anchors], [action/expression], [wardrobe/prop state], [location], [camera: size+angle+move], [lighting/time], [style] --negative: new face, outfit change, extra fingers, morphing, flicker'. 3) Continuity: same seed + reference image/LoRA/adapter, fixed weight; locked palette/wardrobe/props; storyboard, first/last-frame bridging, match cuts on action/eyeline. 4) Voice: one profile/clone, fixed pitch/pace/accent; dialogue timed to shot, lip-sync, room tone; ambience/music/SFX ducked under lines. 5) QC: upscale, interpolate, deflicker, frame-check vs Bible, color-match, export master+captions. FIX: face drifts→raise reference weight, lower motion; outfit morphs→repeat anchors, simplify action; voice shifts→reuse profile, re-time.
+> LOCKED LOOK: 1) Bible: front/side/back, neutral+5 expressions, 3 poses, palette hexes; anchors verbatim, never paraphrased: 'Mina,9,round cheeks,amber eyes,teal bob+coral clip,mustard hoodie,navy shorts,white shoes,4-head,star cheek mark'. 2) Shot='[anchors]+[action/expression]+[wardrobe/prop]+[place]+[size/angle/move]+[light]+[style]; Negative:new face/hair/outfit,extra fingers,morphing,flicker'. 3) Lock seed+reference+LoRA/adapter(.75); reuse palette/props/backgrounds; begin clips from prior held last frame; match action/eyeline; one change/retry. 4) Saved voice profile: pitch/pace/accent/mic frozen; ≤2.5 words/s, .3s breath pre-line; phoneme lip-sync(check p/b/m); room tone/ambience, music −18dB under dialogue, SFX on visible hits. 5) QC at 100% vs Bible, reject drift; deflicker, interpolate 24fps, upscale 2× last, colour-match; export 1080p H.264, −14LUFS, captions. FIX face drift:↑ref,↓motion; outfit melts:shorten,restate; lips slip:re-time; voice shifts:redo from profile.
 
-(994 characters, 112 words; gate 1–1000 characters.)
+(992 characters, 101 words; gate 1–1000 characters.)
 
 ## Run
 
@@ -18,13 +20,15 @@ One reusable AI video formula for a short animated story that keeps the same cha
 python3 main.py
 ```
 
-Writes the entry text to `/output/entry.txt` (falling back to `./output/entry.txt`) and validates it against the 1000-character gate.
+Writes the entry text to `/output/entry.txt` (falling back to `./output/entry.txt`) after validating it against the 1000-character gate.
 
 ## Test
 
 ```bash
 python3 test_entry.py
 ```
+
+Checks the character gate, coverage of the brief (character sheet, shot template, continuity, sound, QC, repairs), that `main.py` writes the entry, and that the make.fun badges above point at this bounty and repository.
 
 ## License
 
